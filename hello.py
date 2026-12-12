@@ -1,0 +1,6 @@
+def say_hello():
+    return "Hello"
+
+
+def say_goodbye():
+    return "Bye"
